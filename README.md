@@ -4,12 +4,14 @@ Dựng thử cách đặt đèn, phông nền và máy ảnh để chụp mô h�
 
 ![Giao diện](giao_dien.jpg)
 
-## Dùng trên máy tính
+**Mở dùng ngay, máy tính hay điện thoại đều được: https://handanba420.github.io/goc-chup-mo-hinh/**
+
+## Tải về máy tính
 
 1. Bấm nút xanh **Code**, chọn **Download ZIP**, rồi giải nén.
 2. Nhấp đúp **`goc_chup_may_tinh.html`**. Mở bằng Chrome, Edge, Firefox hay Brave đều được, không cần cài gì, không cần mạng.
 
-## Dùng trên điện thoại Android
+## Cài app trên điện thoại Android
 
 1. Mở trang này trên điện thoại, vào mục [Releases](../../releases/latest), tải file `goc_chup_cong_khai.apk`.
 2. Mở file vừa tải. Máy hỏi thì cho phép cài ứng dụng từ nguồn này.
